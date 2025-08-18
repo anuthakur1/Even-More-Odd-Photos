@@ -1,3 +1,5 @@
+**USACO Bronze 2021**
+
 https://usaco.org/index.php?page=viewproblem2&cpid=1084
 
 Farmer John is yet again trying to take a photograph of his N
